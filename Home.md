@@ -1,6 +1,6 @@
 Resources 
 =========
-Bookmarks to link to read about the subject (or part of it)
+Bookmarks to read about the subject (or part of it)
 
 Splitting PDF
 --------------
